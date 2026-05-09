@@ -10,6 +10,8 @@ public class ProviderSnapshot
     public ProviderStatus Status { get; set; }
     public List<UsageWindow> Windows { get; set; }
     public string? ErrorMessage { get; set; }
+    public CollectionSource Source { get; set; }
+    public RiskLevel Risk { get; set; }
 
     public ProviderSnapshot(string id, string displayName, AuthInfo auth)
     {
@@ -19,5 +21,7 @@ public class ProviderSnapshot
         Confidence = ConfidenceLevel.Unknown;
         Status = ProviderStatus.Ok;
         Windows = new List<UsageWindow>();
+        Source = CollectionSource.Unknown;
+        Risk = RiskLevel.Unknown;
     }
 }

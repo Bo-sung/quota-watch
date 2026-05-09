@@ -43,13 +43,15 @@ public class ShowCommand
         foreach (var provider in snapshot.Providers)
         {
             Console.WriteLine(provider.DisplayName);
+            Console.WriteLine($"  source      {GetSourceDisplay(provider.Source)}");
             Console.WriteLine($"  auth        {GetAuthModeDisplay(provider.Auth.Mode)}");
 
             foreach (var window in provider.Windows)
             {
-                Console.WriteLine($"  {window.Label,-11} {window.UsedPercent}% used / {window.LeftPercent}% left");
+                Console.WriteLine($"  {window.Label,-11} {window.UsedPercent}%{(window.Estimated ? " estimated" : "")}");
             }
 
+            Console.WriteLine($"  risk        {GetRiskDisplay(provider.Risk)}");
             Console.WriteLine($"  confidence  {GetConfidenceDisplay(provider.Confidence)}");
 
             if (provider.LastRefresh.HasValue)
@@ -74,6 +76,15 @@ public class ShowCommand
         Console.WriteLine(json);
     }
 
+    private static string GetSourceDisplay(CollectionSource source) =>
+        source switch
+        {
+            CollectionSource.InteractiveSession => "interactive-session",
+            CollectionSource.LocalLogs => "local-logs",
+            CollectionSource.ConfigEstimate => "config-estimate",
+            _ => "unknown"
+        };
+
     private static string GetAuthModeDisplay(AuthMode mode) =>
         mode switch
         {
@@ -82,6 +93,16 @@ public class ShowCommand
             AuthMode.Subscription => "Subscription",
             AuthMode.SessionToken => "Session Token",
             _ => "Unknown"
+        };
+
+    private static string GetRiskDisplay(RiskLevel risk) =>
+        risk switch
+        {
+            RiskLevel.Critical => "critical",
+            RiskLevel.High => "high",
+            RiskLevel.Medium => "medium",
+            RiskLevel.Low => "low",
+            _ => "unknown"
         };
 
     private static string GetConfidenceDisplay(ConfidenceLevel level) =>

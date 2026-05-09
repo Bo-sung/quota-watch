@@ -1,5 +1,3 @@
-using QuotaWatch.Core.Providers.MockProviders;
-
 namespace QuotaWatch.Core.Providers;
 
 public class ProviderRegistry
@@ -9,8 +7,8 @@ public class ProviderRegistry
     public ProviderRegistry()
     {
         RegisterProvider(new ClaudeProvider());
-        RegisterProvider(new MockCodexProvider());
-        RegisterProvider(new MockGeminiProvider());
+        RegisterProvider(new CodexProvider());
+        RegisterProvider(new GeminiProvider());
     }
 
     public void RegisterProvider(IQuotaProvider provider)

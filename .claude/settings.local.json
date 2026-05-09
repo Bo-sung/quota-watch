@@ -15,7 +15,25 @@
       "Bash(git switch *)",
       "Bash(src/QuotaWatch.Cli/bin/Debug/net8.0/QuotaWatch.Cli --help)",
       "Read(//c/Users/sbss0/.claude/projects/j--prj-quota-watch/**)",
-      "Bash(dotnet build *)"
+      "Bash(dotnet build *)",
+      "Bash(claude --)",
+      "Read(//c/Users/sbss0/.claude/**)",
+      "Bash(env)",
+      "PowerShell(claude --help 2>&1)",
+      "WebFetch(domain:github.com)",
+      "Bash(npx ccusage@latest daily --json)",
+      "Bash(npx ccusage@latest monthly --json)",
+      "Bash(dotnet clean *)",
+      "Bash(dotnet nuget *)",
+      "Bash(dotnet package *)",
+      "Bash(dotnet restore *)",
+      "Bash(find ~/.nuget/packages/porta.pty -type f -name \"*.dll\" -o -name \"*.xml\" | head -10)",
+      "Read(//c/Users/sbss0/.nuget/packages/porta.pty/**)",
+      "WebFetch(domain:www.nuget.org)",
+      "Bash(echo \"Exit code: $?\")",
+      "Bash(cat)",
+      "Bash(chmod +x /tmp/test_claude.sh)",
+      "Bash(timeout 10 /tmp/test_claude.sh)"
     ]
   }
 }
