@@ -4,7 +4,18 @@
       "PowerShell(Get-ChildItem -Path \"j:\\\\prj\\\\quota-watch\" -Force | Select-Object Name, @{Name='Type';Expression={if\\($_.PSIsContainer\\) {'Dir'} else {'File'}}})",
       "Bash(dotnet run *)",
       "Bash(dotnet test *)",
-      "Bash(git commit -m ' *)"
+      "Bash(git commit -m ' *)",
+      "Bash(git flow *)",
+      "Bash(echo \".claude/\")",
+      "Bash(git commit *)",
+      "Bash(git restore *)",
+      "Bash(git branch *)",
+      "Bash(git checkout *)",
+      "Bash(git config *)",
+      "Bash(git switch *)",
+      "Bash(src/QuotaWatch.Cli/bin/Debug/net8.0/QuotaWatch.Cli --help)",
+      "Read(//c/Users/sbss0/.claude/projects/j--prj-quota-watch/**)",
+      "Bash(dotnet build *)"
     ]
   }
 }

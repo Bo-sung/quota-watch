@@ -8,7 +8,7 @@ public class ProviderRegistry
 
     public ProviderRegistry()
     {
-        RegisterProvider(new MockClaudeProvider());
+        RegisterProvider(new ClaudeProvider());
         RegisterProvider(new MockCodexProvider());
         RegisterProvider(new MockGeminiProvider());
     }
