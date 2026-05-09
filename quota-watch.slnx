@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/QuotaWatch.Cli/QuotaWatch.Cli.csproj" />
+    <Project Path="src/QuotaWatch.Core/QuotaWatch.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/QuotaWatch.Tests/QuotaWatch.Tests.csproj" />
+  </Folder>
+</Solution>

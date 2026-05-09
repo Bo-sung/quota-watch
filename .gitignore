@@ -1,0 +1,73 @@
+# Build results
+bin/
+obj/
+dist/
+*.dll
+*.exe
+*.so
+*.dylib
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.sln.user
+*.sln.DotSettings
+*.sln.DotSettings.user
+
+# Rider
+.idea/
+.idea_modules/
+*.sln.iml
+
+# Local user settings
+launchSettings.json
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Test results
+TestResults/
+coverage/
+*.trx
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Runtime
+*.pdb
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Config (but keep sample)
+config.json
+!samples/config.example.json
+
+# Cache
+.cache/
+tmp/
+temp/
+
+# IDE
+*.swp
+*.swo
+*~
+.#*
+
+# Node (for future web/desktop)
+node_modules/
+.next/
+dist/
